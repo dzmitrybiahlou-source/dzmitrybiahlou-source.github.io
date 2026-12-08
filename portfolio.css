@@ -194,3 +194,14 @@ html:has(.lightbox[open]) { overflow: hidden; }
   .intro-actions .button { flex: 1 1 100%; }
 }
 .about .story { border: 0; background: none; padding: 0; margin: 0; }
+
+/* v7.1: condensed texts. Client chips, 9 career numbers, competencies and AI tools */
+.client-list, .skill-chips { list-style: none; margin: .8rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.client-list li, .skill-chips li { border: 1px solid var(--line); border-radius: 99rem; padding: .38rem .8rem; font-size: .88rem; color: #d6e0e8; background: #ffffff06; }
+.client-list li { border-color: #473737; }
+.impact-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.impact-grid dt { font-size: clamp(1.6rem, 2.6vw, 2.2rem); }
+.skills { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4.5rem); margin-top: clamp(2.5rem, 5vw, 4rem); padding-top: clamp(2rem, 4vw, 3rem); border-top: 1px solid var(--line); }
+.skills p:not(.eyebrow) { color: #c9d4dd; line-height: 1.6; margin-top: .8rem; }
+@media (max-width: 64rem) { .skills { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 43rem) { .impact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
