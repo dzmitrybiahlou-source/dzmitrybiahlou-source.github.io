@@ -157,3 +157,40 @@ html:has(.lightbox[open]) { overflow: hidden; }
 /* v6.7: Sber gallery, 4 landscape photos shown larger and uncropped */
 .g4 { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: auto; }
 .g4 .ph { aspect-ratio: 3 / 2; }
+
+/* v7: audit changes. Hero claim, numbers band, case taglines, story and how I lead */
+.intro-claim { font: 700 clamp(1.3rem, 2.4vw, 1.85rem)/1.18 var(--display); letter-spacing: -.02em; color: #e6edf3; margin: 0 0 1rem; }
+.intro-lede { max-width: 36rem; color: var(--muted); margin: 0 0 1.1rem; }
+.intro-facts { display: flex; flex-wrap: wrap; gap: .4rem .5rem; margin: 0 0 1.4rem; padding: 0; }
+.intro-facts span { font: 600 .8rem var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--ice); border: 1px solid #2c4456; background: #0f1e2b; border-radius: 99rem; padding: .35rem .75rem; }
+.intro-note { margin: 1rem 0 0; color: var(--muted); font-size: .85rem; }
+
+.impact { padding-block: 0 clamp(2.5rem, 5vw, 4rem); }
+.impact h2.eyebrow { margin: 0 0 1rem; font-size: .75rem; }
+.impact-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .6rem; margin: 0; }
+.impact-grid div { border: 1px solid var(--line); border-radius: .5rem; padding: 1rem .95rem; background: #ffffff05; }
+.impact-grid dt { font: 800 clamp(1.8rem, 3vw, 2.5rem)/1 var(--display); letter-spacing: -.03em; color: var(--ice); }
+.impact-grid dd { margin: .45rem 0 0; color: var(--muted); font-size: .85rem; line-height: 1.35; }
+
+.project-text .tagline { margin: -.35rem 0 1rem; font: 600 1.05rem/1.35 var(--display); color: var(--ice); }
+
+.about { border-top: 1px solid var(--line); padding-block: clamp(3rem, 7vw, 5.5rem); }
+.about-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
+.story h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.08; letter-spacing: -.03em; margin: .5rem 0 1.1rem; }
+.story h2 span { color: var(--ice); }
+.story p:not(.eyebrow) { color: #c9d4dd; font-size: 1.05rem; line-height: 1.65; }
+.principles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; margin: .8rem 0 0; }
+.principles div { border: 1px solid var(--line); border-radius: .5rem; padding: 1.05rem; background: #ffffff05; }
+.principles dt { font: 700 1.05rem var(--display); color: #e6edf3; }
+.principles dd { margin: .4rem 0 0; color: var(--muted); font-size: .92rem; line-height: 1.45; }
+
+@media (max-width: 64rem) {
+  .impact-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .about-inner { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 43rem) {
+  .impact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .principles { grid-template-columns: minmax(0, 1fr); }
+  .intro-actions .button { flex: 1 1 100%; }
+}
+.about .story { border: 0; background: none; padding: 0; margin: 0; }
