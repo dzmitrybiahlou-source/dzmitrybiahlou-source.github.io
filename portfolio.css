@@ -236,3 +236,21 @@ html:has(.lightbox[open]) { overflow: hidden; }
 .eyebrow, .subhead { font-weight: 700; }
 .chapter-nav a, .client-list li, .skill-chips li, .project-index a { font-weight: 600; }
 .button { font-weight: 800; }
+
+/* v9: Archivo Expanded for display type (Alena's choice, Dec 2026). Body stays Inter */
+.portfolio-page { --display: 'Archivo', 'Manrope', system-ui, sans-serif; }
+.portfolio-page :is(h1, h2, h3, h4, .wordmark, .chapter-num, .tagline, .impact-grid dt, .principles dt) { font-stretch: 125%; }
+.portfolio-page :is(.eyebrow, .subhead) { font-stretch: normal; }
+.intro h1 { font-size: clamp(2.9rem, 6.4vw, 5.6rem); font-weight: 900; letter-spacing: -.035em; line-height: .95; }
+.intro-claim { font-size: clamp(1.3rem, 2.3vw, 1.85rem); font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
+.chapter-head h2 { font-size: clamp(2.1rem, 5.2vw, 4.4rem); font-weight: 900; letter-spacing: -.035em; }
+.chapter-num { font-size: clamp(2.1rem, 5.2vw, 4.4rem); font-weight: 900; }
+.project h3 { font-size: clamp(1.65rem, 3.2vw, 2.65rem); font-weight: 900; letter-spacing: -.03em; line-height: 1.02; }
+.overview h3 { font-size: clamp(1.5rem, 2.8vw, 2.3rem); font-weight: 900; letter-spacing: -.03em; }
+.project .project-text .tagline { font-size: clamp(1rem, 1.35vw, 1.15rem); letter-spacing: -.01em; }
+.highlight h4 { font-size: clamp(.98rem, 1.2vw, 1.08rem); letter-spacing: -.005em; }
+.impact-grid dt { font-size: clamp(1.9rem, 3.4vw, 2.9rem); font-weight: 900; letter-spacing: -.035em; }
+.story h2 { font-size: clamp(1.8rem, 3.6vw, 3rem); font-weight: 900; letter-spacing: -.035em; }
+.principles dt { font-size: 1.02rem; }
+.contact h2 { font-weight: 900; letter-spacing: -.035em; font-size: clamp(2.6rem, 7vw, 5.6rem); }
+@media (max-width: 43rem) { .impact-grid dt { font-size: 1.65rem; } .intro h1 { font-size: 2.9rem; } }
