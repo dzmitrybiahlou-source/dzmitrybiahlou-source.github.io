@@ -225,3 +225,14 @@ html:has(.lightbox[open]) { overflow: hidden; }
 .intro-claim span { color: var(--ice); }
 .project > .highlight + .highlight { margin-top: -.6rem; }
 @media (max-width: 43rem) { .impact-grid dt { font-size: 2rem; } }
+
+/* v8.1: heavier type across the page */
+.portfolio-page { font-weight: 500; }
+.project-text > p:not(.eyebrow):not(.tagline), .overview-copy > p:not(.eyebrow), .agency-copy p, .highlight p, .story p:not(.eyebrow), .skills p:not(.eyebrow) { font-weight: 500; color: #dbe4eb; }
+.intro-lede { font-weight: 500; color: #c3d0db; }
+.impact-grid dd, .principles dd, .intro-note, .chapter-meta { font-weight: 600; }
+.project .project-text .tagline, .highlight h4, .principles dt { font-weight: 800; }
+.intro h1, .chapter-head h2, .project h3, .overview h3, .story h2, .intro-claim, .impact-grid dt { font-weight: 800; }
+.eyebrow, .subhead { font-weight: 700; }
+.chapter-nav a, .client-list li, .skill-chips li, .project-index a { font-weight: 600; }
+.button { font-weight: 800; }
