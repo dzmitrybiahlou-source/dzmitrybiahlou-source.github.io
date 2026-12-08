@@ -205,3 +205,23 @@ html:has(.lightbox[open]) { overflow: hidden; }
 .skills p:not(.eyebrow) { color: #c9d4dd; line-height: 1.6; margin-top: .8rem; }
 @media (max-width: 64rem) { .skills { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 43rem) { .impact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* v8: more expressive typography (audit): bigger headings and results, tighter display type, shorter measure */
+.intro-claim { font-size: clamp(1.55rem, 2.9vw, 2.35rem); font-weight: 800; line-height: 1.1; letter-spacing: -.03em; }
+.chapter-head h2 { font-size: clamp(2.6rem, 6.5vw, 5.4rem); letter-spacing: -.05em; }
+.chapter-num { font-size: clamp(2.8rem, 6.5vw, 5.4rem); }
+.project h3 { font-size: clamp(2rem, 4.2vw, 3.4rem); line-height: 1; letter-spacing: -.045em; margin-bottom: .7rem; }
+.overview h3 { font-size: clamp(1.8rem, 3.6vw, 2.9rem); line-height: 1.02; letter-spacing: -.04em; }
+.project .project-text .tagline { margin: 0 0 1.2rem; font: 700 clamp(1.1rem, 1.6vw, 1.3rem)/1.3 var(--display); letter-spacing: -.015em; color: var(--accent, var(--ice)); }
+.project-text > p:not(.eyebrow):not(.tagline), .overview-copy > p:not(.eyebrow), .agency-copy p { font-size: 1.03rem; line-height: 1.68; max-width: 38rem; }
+.highlight h4 { font-size: clamp(1.05rem, 1.4vw, 1.2rem); letter-spacing: -.015em; }
+.impact-grid div { padding: 1.2rem 1.1rem 1.1rem; }
+.impact-grid dt { font-size: clamp(2.3rem, 4.2vw, 3.5rem); font-weight: 800; line-height: .95; letter-spacing: -.05em; }
+.impact-grid dd { font-size: .92rem; margin-top: .55rem; }
+.story h2 { font-size: clamp(2.2rem, 4.6vw, 3.7rem); line-height: 1; letter-spacing: -.045em; }
+.story p:not(.eyebrow) { font-size: 1.1rem; line-height: 1.7; }
+.principles dt { font-size: 1.15rem; letter-spacing: -.015em; }
+.contact h2 { letter-spacing: -.05em; }
+.intro-claim span { color: var(--ice); }
+.project > .highlight + .highlight { margin-top: -.6rem; }
+@media (max-width: 43rem) { .impact-grid dt { font-size: 2rem; } }
